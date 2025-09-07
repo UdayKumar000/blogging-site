@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deployment Diagram</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        background-color: #f5f5f5;
+      }
+      .box {
+        border: 2px solid #333;
+        border-radius: 8px;
+        background-color: #fff;
+        width: 400px;
+        padding: 16px;
+        margin: 12px 0;
+        box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .arrow {
+        font-size: 24px;
+        margin: 0;
+      }
+      .title {
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 8px;
+      }
+      .content {
+        padding-left: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="title">Client Machine</div>
+      <div class="content">
+        - Web Browser<br />
+        - Sends requests to web server
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="box">
+      <div class="title">Web/Application Server</div>
+      <div class="content">
+        - Hosts Backend (Flask)<br />
+        - Handles API endpoints<br />
+        - Performs sentiment analysis<br />
+        - Communicates with external APIs
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="box">
+      <div class="title">External API Services</div>
+      <div class="content">
+        - News API (mboum, NewsAPI)<br />
+        - Stock Price API (Yahoo Finance, Alpha V)<br />
+        - NLP Model API (FinBERT / HuggingFace)
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="box">
+      <div class="title">Database Server</div>
+      <div class="content">
+        - Stores news headlines<br />
+        - Sentiment scores<br />
+        - Stock history data<br />
+        - User logs
+      </div>
+    </div>
+  </body>
+</html>

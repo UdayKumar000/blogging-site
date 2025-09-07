@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - My Blog</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: #333;
+        color: white;
+        padding: 1rem 2rem;
+        text-align: center;
+      }
+      .container {
+        max-width: 400px;
+        margin: 3rem auto;
+        background: white;
+        padding: 2rem;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="password"] {
+        width: 100%;
+        padding: 0.8rem;
+        margin: 0.5rem 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      button {
+        width: 100%;
+        background: #333;
+        color: white;
+        padding: 0.8rem;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 1rem;
+      }
+      button:hover {
+        background: #555;
+      }
+      .login-link {
+        text-align: center;
+        margin-top: 1rem;
+      }
+      .login-link a {
+        text-decoration: none;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Sign Up</h1>
+    </header>
+
+    <div class="container">
+      <h2>Create Account</h2>
+      <form action="/signup" method="post">
+        <label for="">First Name</label>
+        <input type="text" placeholder="FirstName" name="firstName" required />
+        <label for="">Last Name</label>
+        <input type="text" placeholder="LastName" name="lastName" required />
+        <label for="">Date Of Birth</label><br />
+        <input type="date" name="dob" required /><br />
+        <label for="">Location</label>
+        <input type="text" placeholder="Location" name="location" required />
+        <label for="">Email</label>
+        <input type="email" placeholder="Email" name="email" required />
+        <label for="">Password</label>
+        <input
+          type="password"
+          placeholder="Password"
+          name="password"
+          required
+        />
+        <label for="">Conform Password</label>
+        <input
+          type="password"
+          placeholder="Conform Password"
+          name="conformPassword"
+          required
+        />
+        <!-- <label for="">Upload Photo</label>
+        <input type="file" name="image" /> -->
+        <button type="submit">Sign Up</button>
+      </form>
+      <div class="login-link">
+        <p>Already have an account? <a href="/login">Login here</a></p>
+      </div>
+    </div>
+  </body>
+</html>
